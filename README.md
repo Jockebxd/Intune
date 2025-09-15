@@ -1,2 +1,2 @@
-# Intune
-Here's my intunes configs
+Hello fellow sysadm :)
+
